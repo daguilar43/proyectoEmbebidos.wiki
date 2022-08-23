@@ -3,18 +3,18 @@ Descripción: Maceta inteligente que permite la interacción entre la planta y e
 Integrantes:
 * Gaia Braccia Polania
 * Diego Aguilar
-* Javier Tobar
+* Javier Tovar
 
 ![](https://cdn.discordapp.com/attachments/1008901174990225459/1011503851054055444/unknown.png)
 
-Requerimientos funcionales:                                                                                                                       * medición de variables que afecten la planta
-* notificar al usuario mediante la pantalla
-* notificar mediante sonidos
-* seleccionar el tipo de planta 
+Requerimientos funcionales:                                                                                                                       * Medición de variables que afecten la planta
+* Notificar al usuario mediante la pantalla
+* Notificar mediante sonidos
+* Seleccionar el tipo de planta 
 
 Requerimientos no funcionales:
-* interacción avanzada con el usuario  
-* versatilidad 
+* Interacción avanzada con el usuario  
+* Versatilidad 
 
 ![Diagrama de Bloques](https://cdn.discordapp.com/attachments/1008901174990225459/1011503490088062986/FSM_2.png)
 
