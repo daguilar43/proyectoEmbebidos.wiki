@@ -1,1 +1,1 @@
-Welcome to the proyectoEmbebidos wiki!
+Welcome to the Amiplanta project!
