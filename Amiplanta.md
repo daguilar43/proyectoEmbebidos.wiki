@@ -4,6 +4,7 @@ Integrantes:
 * Gaia Braccia Polania
 * Diego Aguilar
 * Javier Tovar
+* Javier Africano
 
 ![](https://cdn.discordapp.com/attachments/1008901174990225459/1011503851054055444/unknown.png)
 
