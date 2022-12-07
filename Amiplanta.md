@@ -16,9 +16,9 @@ Amiplanta es una maceta inteligente que busca facilitar el cuidado de las planta
 
 ![](https://cdn.discordapp.com/attachments/1008901174990225459/1011503851054055444/unknown.png)
 
-## Requerimientos funcionales                                                                                                                       * Medición de variables que afecten la planta
+## Requerimientos funcionales                                                                                                                       
+* Medición de variables que afecten la planta
 * Notificar al usuario mediante la pantalla
-* Notificar mediante sonidos
 * Seleccionar el tipo de planta 
 
 ## Requerimientos no funcionales
