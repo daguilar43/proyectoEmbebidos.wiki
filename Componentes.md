@@ -27,6 +27,12 @@ Para la detección de movimiento de nuestro proyecto se eligió el modulo PIR mo
 ![PIR HC-SR501](https://dynamoelectronics.com/wp-content/uploads/2017/09/irmodule_3.jpg)
 En el siguiente link se puede obtener la información completa del modulo: [https://components101.com/sensors/hc-sr501-pir-sensor](HC-SR501 )
 ## Sensor de humedad
+Para leer la humedad de la tierra se eligió el sensor capacitivo para humedad en suelos [SEN0193](https://www.sigmaelectronica.net/producto/sen0193/), el cual integra una sonda hecha de un material anticorrosivo que garantiza un largo periodo de vida útil, realiza la lectura a partir de la variación de capacitancia y gracias a un regulador de voltaje incluido en la tarjeta, permite trabajar en un rango de 3.3V - 5V en aplicaciones como jardinería y agricultura. Sus principales características son:
+* Voltaje de Operación 3.3-5VDC
+* Voltaje de salida 0~3VDC
+* Dimensión 98mm x 23 mm
+![](https://media.digikey.com/Photos/DFRobot/SEN0193.JPG)
+En el siguiente link se puede ver la información completa sobre este sensor: [SEN0193](https://www.sigmaelectronica.net/wp-content/uploads/2018/04/sen0193-humedad-de-suelos.pdf)
 ## Sensor de temperatura
 ## Pantalla LCD 
 ## Sensor nivel de luz 
