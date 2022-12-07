@@ -8,13 +8,13 @@ A partir de esto se podría pensar que el tener algunas plantas en nuestro hogar
 ## Descripción
 Amiplanta es una maceta inteligente que busca facilitar el cuidado de las plantas permitiendo la interacción entre la planta y el usuario de manera divertida y amigable mediante una pantalla interactiva que muestra las emociones de la planta dependiendo de sus necesidades.
 
+![](https://cdn.discordapp.com/attachments/1008901174990225459/1011503851054055444/unknown.png)
+
 ## Integrantes
 * Gaia Braccia Polania
 * Diego Aguilar
 * Javier Tovar
 * Javier Africano
-
-![](https://cdn.discordapp.com/attachments/1008901174990225459/1011503851054055444/unknown.png)
 
 ## Requerimientos funcionales                                                                                                                       
 * Medición de variables que afecten la planta
