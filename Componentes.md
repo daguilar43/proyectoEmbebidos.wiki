@@ -11,6 +11,7 @@ El microcontrolador elegido para el desarrollo del proyecto fue la ESP32, ya que
 * 2 x I2C
 * 2 x I2S
 * 3 x UART
+![](https://cdn.shopify.com/s/files/1/0069/0028/5529/products/esp32-1_grande.jpg?v=1558320955)
 
 ## Sensor de movimiento 
 ## Sensor de humedad
