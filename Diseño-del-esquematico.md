@@ -8,6 +8,7 @@ El primer paso para el desarrollo del esquemático fue la verificación de las e
 
 ## Bloque Power
 Para la parte de alimentación del circuito se pensó en dos opciones principales y un switch de selección de fuente y apagado, además de un led de verificación de encendido.
+![P3](https://user-images.githubusercontent.com/31490000/206098530-8c7a702c-431c-4a60-813c-72d3ec85b64c.PNG)
 ### Alimentación por tomacorriente
 Con un conector tipo jack, el cual esta conectado a una fuente de 5 voltios que puede ser un cargador de celular conectado a un tomacorriente.
 ![P1](https://user-images.githubusercontent.com/31490000/206098525-f55663cc-c4e6-4ed3-a7e3-cf86d2a283e9.PNG)
@@ -17,7 +18,7 @@ Como segunda opción para alimentar el circuito, se plantea mediante un conector
 ### Regulador de Voltaje
 Ya que algunos de los módulos a usar funcionan a 3.3V, se incluye un regulador a esta tensión, teniendo en cuenta las instrucciones de conexión puestas por el fabricante en el datasheet, se conectan dos capacitores a cada una de las entradas del regulador.
 ![p2](https://user-images.githubusercontent.com/31490000/206098526-206eb00f-a227-4001-9d65-51b1b9f0be9e.PNG)
-![P3](https://user-images.githubusercontent.com/31490000/206098530-8c7a702c-431c-4a60-813c-72d3ec85b64c.PNG)
+
 
 ![Boot](https://user-images.githubusercontent.com/31490000/206098521-7d45c407-adf9-4abc-8107-163f63a58ac7.PNG)
 ![Oled](https://user-images.githubusercontent.com/31490000/206098524-120e3ff9-27da-414f-b30f-2116db1ceacf.PNG)
