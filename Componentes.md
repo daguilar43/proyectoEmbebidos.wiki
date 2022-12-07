@@ -1,5 +1,6 @@
 # Componentes
 A continuación se listan los componentes usados para el desarrollo del proyecto con una breve descripción y características principales de cada uno de los elementos.
+
 ## ESP32-WROOM-32
 El microcontrolador elegido para el desarrollo del proyecto fue la ESP32, ya que es una placa de bajo costo cuyo precio esta alrededor de los 30.000 COP y brinda muy buenas especificaciones en memoria y velocidad de procesamiento para nuestro proyecto. Algunas de las características mas importantes de esta placa son:
 * CPU: microprocesador de 32-bit Xtensa LX6 de doble núcleo (o de un solo núcleo), operando a 160 o 240 MHz y rindiendo hasta 600 [DMIPS](https://es.wikipedia.org/wiki/Dhrystone)
@@ -13,7 +14,6 @@ El microcontrolador elegido para el desarrollo del proyecto fue la ESP32, ya que
 * 2 x I2S
 * 3 x UART
 ![](https://cdn.shopify.com/s/files/1/0069/0028/5529/products/esp32-1_grande.jpg?v=1558320955)
-
 En el siguiente link se puede obtener la información completa de la placa: [Datasheet ESP-32-WROOM-32](https://octopart.com/datasheet/esp32-wroom-32-espressif+systems-91025511)
 
 ## Sensor de movimiento 
@@ -26,6 +26,7 @@ Para la detección de movimiento de nuestro proyecto se eligió el modulo PIR mo
 * Dimensiones: 3.2 x 2.4 x 1.8 cms 
 ![PIR HC-SR501](https://dynamoelectronics.com/wp-content/uploads/2017/09/irmodule_3.jpg)
 En el siguiente link se puede obtener la información completa del modulo: [https://components101.com/sensors/hc-sr501-pir-sensor](HC-SR501 )
+
 ## Sensor de humedad
 Para leer la humedad de la tierra se eligió el sensor capacitivo para humedad en suelos [SEN0193](https://www.sigmaelectronica.net/producto/sen0193/), el cual integra una sonda hecha de un material anticorrosivo que garantiza un largo periodo de vida útil, realiza la lectura a partir de la variación de capacitancia y gracias a un regulador de voltaje incluido en la tarjeta, permite trabajar en un rango de 3.3V - 5V en aplicaciones como jardinería y agricultura. Sus principales características son:
 * Voltaje de Operación 3.3-5VDC
@@ -33,6 +34,7 @@ Para leer la humedad de la tierra se eligió el sensor capacitivo para humedad e
 * Dimensión 98mm x 23 mm
 ![](https://media.digikey.com/Photos/DFRobot/SEN0193.JPG)
 En el siguiente link se puede ver la información completa sobre este sensor: [Datasheet SEN0193](https://drive.google.com/file/d/1QKo8_WA9o6gvB5if4OE23_J2GibgCROu/view?usp=sharing)
+
 ## Sensor de temperatura
 Para la parte de temperatura se eligió el sensor [DS18B20](https://ferretronica.com/products/sensor-de-temperatura-ds18b20?variant=50440109844&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr--xRPg4C7uEE53hlG-hNHofVZCioe0LZz8PUHgD26b4OfnXXnf9aDoaAlLBEALw_wcB) que es usado comúnmente para la medición de temperatura ambiente, soportando lecturas multipunto. Sus principales características son:
 * Interface: 1 wire
@@ -41,7 +43,13 @@ Para la parte de temperatura se eligió el sensor [DS18B20](https://ferretronica
 * Precisión: +/- 0.5°C de -10°C a +85°C
 ![](https://http2.mlstatic.com/D_NQ_NP_2X_751224-MCO43992605040_112020-F.webp)
 Para información completa sobre este sensor, se puede visitar la siguiente pagina: [Datasheet DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
+
+## Sensor nivel de luz
+El sensor [APDS9960](https://www.mactronica.com.co/sensor-de-color-rgb-gestos-y-luz-ambiente-apds-9960) se escogió para la detección del nivel de luz al que esta expuesta la planta, ya que es compatible con cualquier microprocesador con I2C y tiene un precio asequible. Sus principales características son:
+* Voltaje de funcionamiento: 3.3V
+* Interface: I2C, dirección = 0x39
+* Rango de distancia de detección: 10cm ~ 20cm
+![](https://innovatronics.com.co/store/img/p/6/7/6/676-thickbox_default.jpg)
+Para mas información sobre este modulo visitar: 
+ 
 ## Pantalla LCD 
-## Sensor nivel de luz 
-Puede encontrarse el datasheet del componente a continuación: 
-*[Datasheet MAX98357A](https://drive.google.com/file/d/1b9kmCuJyGRnX56YOPs9v2bvsPEi7-hte/view?usp=sharing)
