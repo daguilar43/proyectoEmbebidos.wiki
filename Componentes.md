@@ -1,4 +1,5 @@
 # Componentes
+A continuación se listan los componentes usados para el desarrollo del proyecto con una breve descripción y características principales de cada uno de los elementos.
 ## ESP32-WROOM-32
 El microcontrolador elegido para el desarrollo del proyecto fue la ESP32, ya que es una placa de bajo costo cuyo precio esta alrededor de los 30.000 COP y brinda muy buenas especificaciones en memoria y velocidad de procesamiento para nuestro proyecto. Algunas de las características mas importantes de esta placa son:
 * CPU: microprocesador de 32-bit Xtensa LX6 de doble núcleo (o de un solo núcleo), operando a 160 o 240 MHz y rindiendo hasta 600 [DMIPS](https://es.wikipedia.org/wiki/Dhrystone)
