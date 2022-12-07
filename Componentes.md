@@ -50,6 +50,6 @@ El sensor [APDS9960](https://www.mactronica.com.co/sensor-de-color-rgb-gestos-y-
 * Interface: I2C, dirección = 0x39
 * Rango de distancia de detección: 10cm ~ 20cm
 ![](https://innovatronics.com.co/store/img/p/6/7/6/676-thickbox_default.jpg)
-Para mas información sobre este modulo visitar: 
+Para mas información sobre este modulo visitar: [Datasheet APDS-9960](https://drive.google.com/file/d/1xPWbNGyhyyKW6RUr7PWC0UiaTA1wyfNv/view?usp=sharing)
  
 ## Pantalla LCD 
