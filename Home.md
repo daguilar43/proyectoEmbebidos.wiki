@@ -1,2 +1,6 @@
 En este repositorio se encuentra el desarrollo del proyecto de la asignatura de Sistemas Embebidos de la Universidad Nacional de Colombia durante el semestre 2022-2, el cual consiste en una maceta inteligente que indique por medio de una pantalla las necesidades de la planta, con el fin de facilitar el cuidado de la planta además de hacer el proceso mucho mas intuitivo, amigable y divertido para cualquier persona.
 # Brochure
+
+![1](https://user-images.githubusercontent.com/103867829/206177416-651c0e00-f570-490a-bcc5-4cd3e2c8414f.png)
+
+![2](https://user-images.githubusercontent.com/103867829/206177436-b7ea3bfc-6d50-4d94-8328-4f5e3909a817.png)
