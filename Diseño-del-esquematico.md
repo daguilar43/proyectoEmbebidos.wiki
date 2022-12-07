@@ -19,6 +19,7 @@ Como segunda opción para alimentar el circuito, se plantea mediante un conector
 Ya que algunos de los módulos a usar funcionan a 3.3V, se incluye un regulador a esta tensión, teniendo en cuenta las instrucciones de conexión puestas por el fabricante en el datasheet, se conectan dos capacitores a cada una de las entradas del regulador.
 ![p2](https://user-images.githubusercontent.com/31490000/206098526-206eb00f-a227-4001-9d65-51b1b9f0be9e.PNG)
 
+## Bloque Bootloader
 
 ![Boot](https://user-images.githubusercontent.com/31490000/206098521-7d45c407-adf9-4abc-8107-163f63a58ac7.PNG)
 
