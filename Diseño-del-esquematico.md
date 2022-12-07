@@ -1,4 +1,4 @@
-#Esquematico por bloques
+# Esquematico por bloques
 A continuación se muestra el resultado final del circuito esquemático del proyecto realizado en la plataforma KiCad.
 ![General](https://user-images.githubusercontent.com/31490000/206098320-3618c119-5136-4908-9afe-056a382008b3.PNG)
 
