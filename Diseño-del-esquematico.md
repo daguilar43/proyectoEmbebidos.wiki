@@ -21,6 +21,11 @@ Ya que algunos de los módulos a usar funcionan a 3.3V, se incluye un regulador 
 
 
 ![Boot](https://user-images.githubusercontent.com/31490000/206098521-7d45c407-adf9-4abc-8107-163f63a58ac7.PNG)
+
+## Bloque PantallaOled
+Se incluye un modulo con los pines de conexión de la pantalla Oled tanto para la alimentación (Vcc y GND), como para la comunicación I2C (SCL y SDA), los cuales van conectados a la ESP32.
 ![Oled](https://user-images.githubusercontent.com/31490000/206098524-120e3ff9-27da-414f-b30f-2116db1ceacf.PNG)
 
+## Bloque Sensores
+Dentro de este bloque se conectan los sensores de movimiento (GPIO) , humedad (GPIO), luz (I2C), temperatura (GPIO) y amplificador de sonido (GPIO), los cuales siguiendo las respectivas recomendaciones de los datasheets a la hora de su montaje, como lo es los capacitores en la alimentación del amplificador de sonido  o la resistencia de 4.7K Ohmios en el sensor de temperatura.
 ![Sensores](https://user-images.githubusercontent.com/31490000/206098531-5d2b48a6-c16a-4cd1-9dff-4775bff81427.PNG)
