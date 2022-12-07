@@ -17,7 +17,7 @@ El microcontrolador elegido para el desarrollo del proyecto fue la ESP32, ya que
 En el siguiente link se puede obtener la información completa de la placa: [Datasheet ESP-32-WROOM-32](https://octopart.com/datasheet/esp32-wroom-32-espressif+systems-91025511)
 
 ## Sensor de movimiento 
-Para la detección de movimiento de nuestro proyecto se eligió el modulo PIR modelo HC-SR501, ya que es un sensor pequeño de bajo costo que se puede graduar a las necesidades de la aplicación correspondiente a partir de dos potenciómetros que permiten variar parámetros como la sensitividad de detección o el tiempo de activación. Algunas de sus características son:
+Para la detección de movimiento de nuestro proyecto se eligió el modulo PIR modelo [HC-SR501](https://dynamoelectronics.com/tienda/sensor-infrarrojo-de-movimiento-pir-hc-sr501/), ya que es un sensor pequeño de bajo costo que se puede graduar a las necesidades de la aplicación correspondiente a partir de dos potenciómetros que permiten variar parámetros como la sensitividad de detección o el tiempo de activación. Algunas de sus características son:
 * Voltaje de alimentación: 5 a 12 VDC 
 * Consumo promedio: 1 mA
 * Rango de distancia: 3 a 7 mts ajustable 
