@@ -53,4 +53,13 @@ El sensor [APDS9960](https://www.mactronica.com.co/sensor-de-color-rgb-gestos-y-
 Para mas información sobre este modulo visitar: [Datasheet APDS-9960](https://drive.google.com/file/d/1xPWbNGyhyyKW6RUr7PWC0UiaTA1wyfNv/view?usp=sharing)
  
 ## Pantalla LCD 
-Es un modulo display [LCD OLED 128x64](https://ferretronica.com/products/modulo-display-lcd-oled-128x64-1-3-i2c-azul-4-pines?variant=27904666632285&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr-8o-W6bRpyvlFH3It2JT4FXv2isNXv0NNfhAGPJx-9NaaS0setBnwQaAqq9EALw_wcB) de 1.3" compatible con Arduino y  cualquier otro microprocesador que posea I2C 
+Es un modulo display [LCD OLED 128x64](https://ferretronica.com/products/modulo-display-lcd-oled-128x64-1-3-i2c-azul-4-pines?variant=27904666632285&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr-8o-W6bRpyvlFH3It2JT4FXv2isNXv0NNfhAGPJx-9NaaS0setBnwQaAqq9EALw_wcB) de 1.3" compatible con Arduino y  cualquier otro microprocesador que posea I2C, gracias a su reducido tamaño, tiene aplicaciones en dispositivos médicos, reproductores portátiles y productos como SmartWatch entre otros. Sus principales características son:
+* Voltaje de Operación DC: 3V ~ 5V
+* Resolución: 128 x 64
+* Ángulo de visión: > 160°
+* Tipo de Comunicación: I2C
+* Ultra bajo consumo de energía: Pantalla Completa iluminada 0.08 W (Muy por debajo de una Pantalla TFT)
+* Temperatura de trabajo: -30 °C ~ 70 °C
+* Tamaño del módulo: 35.4 mm x 33.5 mm x 4.3 mm
+![](https://http2.mlstatic.com/D_NQ_NP_653988-MCO41536634098_042020-O.jpg)
+La información completa sobre la pantalla se puede ver en: [LCD OLED 128x64](https://pdf1.alldatasheet.com/datasheet-pdf/view/196334/ETC2/12864-12.html)
