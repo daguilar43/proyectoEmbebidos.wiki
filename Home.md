@@ -3,4 +3,5 @@ En este repositorio se encuentra el desarrollo del proyecto de la asignatura de 
 
 ![1](https://user-images.githubusercontent.com/103867829/206177416-651c0e00-f570-490a-bcc5-4cd3e2c8414f.png)
 
-![2](https://user-images.githubusercontent.com/103867829/206177436-b7ea3bfc-6d50-4d94-8328-4f5e3909a817.png)
+![2](https://user-images.githubusercontent.com/31490000/206188051-57af8f54-c9eb-48c8-b29d-79afd5db9c7b.png)
+
