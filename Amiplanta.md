@@ -18,6 +18,7 @@ Maceta inteligente que permite la interacción entre la planta y el usuario de m
 * Interacción avanzada con el usuario  
 * Versatilidad 
 
+## Diagrama de bloques
 ![Diagrama de Bloques](https://cdn.discordapp.com/attachments/1008901174990225459/1011503490088062986/FSM_2.png)
 
 
