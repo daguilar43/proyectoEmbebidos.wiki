@@ -32,7 +32,7 @@ Para leer la humedad de la tierra se eligió el sensor capacitivo para humedad e
 * Voltaje de salida 0~3VDC
 * Dimensión 98mm x 23 mm
 ![](https://media.digikey.com/Photos/DFRobot/SEN0193.JPG)
-En el siguiente link se puede ver la información completa sobre este sensor: [SEN0193](https://www.sigmaelectronica.net/wp-content/uploads/2018/04/sen0193-humedad-de-suelos.pdf)
+En el siguiente link se puede ver la información completa sobre este sensor: [Datasheet SEN0193](https://drive.google.com/file/d/1QKo8_WA9o6gvB5if4OE23_J2GibgCROu/view?usp=sharing)
 ## Sensor de temperatura
 Para la parte de temperatura se eligió el sensor [DS18B20](https://ferretronica.com/products/sensor-de-temperatura-ds18b20?variant=50440109844&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr--xRPg4C7uEE53hlG-hNHofVZCioe0LZz8PUHgD26b4OfnXXnf9aDoaAlLBEALw_wcB) que es usado comúnmente para la medición de temperatura ambiente, soportando lecturas multipunto. Sus principales características son:
 * Interface: 1 wire
