@@ -11,7 +11,7 @@ El microcontrolador elegido para el desarrollo del proyecto fue la ESP32, ya que
 * 2 x I2C
 * 2 x I2S
 * 3 x UART
-![](https://cdn.shopify.com/s/files/1/0069/0028/5529/products/esp32-1_grande.jpg?v=1558320955)}
+![](https://cdn.shopify.com/s/files/1/0069/0028/5529/products/esp32-1_grande.jpg?v=1558320955)
 
 En el siguiente link se puede obtener la información completa de la placa: [Datasheet ESP-32-WROOM-32](https://octopart.com/datasheet/esp32-wroom-32-espressif+systems-91025511)
 
@@ -24,9 +24,10 @@ Para la detección de movimiento de nuestro proyecto se eligió el modulo PIR mo
 * Tensión de salida en alto: 3.3 VDC
 * Dimensiones: 3.2 x 2.4 x 1.8 cms 
 ![PIR HC-SR501](https://dynamoelectronics.com/wp-content/uploads/2017/09/irmodule_3.jpg)
+En el siguiente link se puede obtener la información completa del modulo: [https://components101.com/sensors/hc-sr501-pir-sensor](HC-SR501 )
 ## Sensor de humedad
 ## Sensor de temperatura
 ## Pantalla LCD 
 ## Sensor nivel de luz 
-Puede encontrarse el datasheet del componente a continuación:
+Puede encontrarse el datasheet del componente a continuación: 
 *[Datasheet MAX98357A](https://drive.google.com/file/d/1b9kmCuJyGRnX56YOPs9v2bvsPEi7-hte/view?usp=sharing)
