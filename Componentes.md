@@ -34,6 +34,13 @@ Para leer la humedad de la tierra se eligió el sensor capacitivo para humedad e
 ![](https://media.digikey.com/Photos/DFRobot/SEN0193.JPG)
 En el siguiente link se puede ver la información completa sobre este sensor: [SEN0193](https://www.sigmaelectronica.net/wp-content/uploads/2018/04/sen0193-humedad-de-suelos.pdf)
 ## Sensor de temperatura
+Para la parte de temperatura se eligió el sensor [DS18B20](https://ferretronica.com/products/sensor-de-temperatura-ds18b20?variant=50440109844&currency=COP&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2021-10-19&utm_source=google&utm_medium=smart_campaign&gclid=Cj0KCQiA7bucBhCeARIsAIOwr--xRPg4C7uEE53hlG-hNHofVZCioe0LZz8PUHgD26b4OfnXXnf9aDoaAlLBEALw_wcB) que es usado comúnmente para la medición de temperatura ambiente, soportando lecturas multipunto. Sus principales características son:
+* Interface: 1 wire
+* Rango de Medición: -55°C ~ +125°C
+* Rango de alimentación: 3V ~ 5.5V
+* Precisión: +/- 0.5°C de -10°C a +85°C
+![](https://http2.mlstatic.com/D_NQ_NP_2X_751224-MCO43992605040_112020-F.webp)
+Para información completa sobre este sensor, se puede visitar la siguiente pagina: [Datasheet DS18B20](https://datasheets.maximintegrated.com/en/ds/DS18B20.pdf)
 ## Pantalla LCD 
 ## Sensor nivel de luz 
 Puede encontrarse el datasheet del componente a continuación: 
